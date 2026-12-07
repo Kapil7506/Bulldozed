@@ -1,0 +1,58 @@
+/* frontend/src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Bebas+Neue&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-[#111111] font-sans antialiased;
+  }
+  h1, h2, h3, .display {
+    @apply font-display tracking-wide uppercase;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#111111] text-white border-2 border-[#111111] font-bold uppercase px-6 py-3 shadow-[4px_4px_0_#efff00] hover:-translate-y-1 active:translate-y-0 transition-all;
+  }
+  .btn-secondary {
+    @apply bg-[#fffbee] text-[#111111] border-2 border-[#111111] font-bold uppercase px-6 py-3 shadow-[4px_4px_0_#111111] hover:-translate-y-1 transition-all;
+  }
+  .card-brutal {
+    @apply bg-white border border-black/10 overflow-hidden;
+  }
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(23, 23, 19, 0.8) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 23, 19, 0.8) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.category-card {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 8px 8px 0 #171713;
+}
+
+.industrial-grid {
+  background-image: 
+    linear-gradient(to right, #111111 1px, transparent 1px),
+    linear-gradient(to bottom, #111111 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee {
+  animation: marquee 25s linear infinite;
+}
