@@ -1,6 +1,6 @@
-from reportlab.lib.pagesizes import A4
-from reportlab.pdfgen import canvas
-from reportlab.lib import colors
+from reportlab.lib.pagesizes import A4  # type: ignore[reportMissingModuleSource]
+from reportlab.pdfgen import canvas  # type: ignore[reportMissingModuleSource]
+from reportlab.lib import colors  # type: ignore[reportMissingModuleSource]
 from io import BytesIO
 
 def build_invoice_pdf(order: dict) -> bytes:
